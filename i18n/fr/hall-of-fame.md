@@ -1,5 +1,5 @@
 ---
-sourceHash: 3e0a9ce21b5a01ada66b52e18698aa647fdca4a4a20be30d85bf646d20697b55
+sourceHash: 2e0abfcac159e62b68322c0a0efda2fbbc571b2c03f936fd8ffa02274fa5e939
 sourcePath: docs/hall-of-fame.md
 ---
 
@@ -22,13 +22,14 @@ réclamation.
 
 | Qui | Commits | Pull requests | Issues |
 |---|---|---|---|
-| **[@BenGlut](https://github.com/BenGlut)** | 1693 | 76 | 27 |
-| **[@Ptitlouis6012](https://github.com/Ptitlouis6012)** | 118 | 77 | 3 |
+| **[@BenGlut](https://github.com/BenGlut)** | 1728 | 76 | 27 |
+| **[@Ptitlouis6012](https://github.com/Ptitlouis6012)** | 121 | 78 | 3 |
 | **[@saucissefarciehumaine-prog](https://github.com/saucissefarciehumaine-prog)** | 5 | 11 | 9 |
-| **[@juditech3D](https://github.com/juditech3D)** | — | 8 | — |
+| **[@juditech3D](https://github.com/juditech3D)** | 1 | 8 | — |
 | **[@suchmememanyskill](https://github.com/suchmememanyskill)** | 39 | — | — |
 | **[@RP3D-S](https://github.com/RP3D-S)** | 2 | 6 | 1 |
 | **[@ennisj](https://github.com/ennisj)** | 21 | — | — |
+| **[@stellio-app](https://github.com/stellio-app)** | — | 3 | — |
 | **[@ijord](https://github.com/ijord)** | — | 2 | — |
 | **[@BastiMila](https://github.com/BastiMila)** | — | 2 | — |
 | **[@AKurka](https://github.com/AKurka)** | — | 2 | — |
