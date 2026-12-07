@@ -14,8 +14,8 @@ contribution, not a complaint.
 
 | Who | Commits | Pull requests | Issues |
 |---|---|---|---|
-| **[@BenGlut](https://github.com/BenGlut)** | 1728 | 76 | 27 |
-| **[@Ptitlouis6012](https://github.com/Ptitlouis6012)** | 121 | 78 | 3 |
+| **[@BenGlut](https://github.com/BenGlut)** | 1758 | 78 | 27 |
+| **[@Ptitlouis6012](https://github.com/Ptitlouis6012)** | 125 | 78 | 3 |
 | **[@saucissefarciehumaine-prog](https://github.com/saucissefarciehumaine-prog)** | 5 | 11 | 9 |
 | **[@juditech3D](https://github.com/juditech3D)** | 1 | 8 | — |
 | **[@suchmememanyskill](https://github.com/suchmememanyskill)** | 39 | — | — |
@@ -33,6 +33,7 @@ contribution, not a complaint.
 | **[@mickadu57](https://github.com/mickadu57)** | — | 1 | — |
 | **[@clauzet-rgb](https://github.com/clauzet-rgb)** | — | 1 | — |
 | **[@sancho0410](https://github.com/sancho0410)** | — | 1 | — |
+| **[@flagrans](https://github.com/flagrans)** | — | — | 1 |
 | **[@ehran](https://github.com/ehran)** | — | — | 1 |
 | **[@hitman4274](https://github.com/hitman4274)** | — | — | 1 |
 | **[@neonlyte54-alt](https://github.com/neonlyte54-alt)** | — | — | 1 |
@@ -42,6 +43,8 @@ contribution, not a complaint.
 | **[@jlperez-lab](https://github.com/jlperez-lab)** | — | — | 1 |
 | **[@ehernandez0619-blip](https://github.com/ehernandez0619-blip)** | — | — | 1 |
 | **[@elphield](https://github.com/elphield)** | — | — | 1 |
+| **[@fjclaude47](https://github.com/fjclaude47)** | — | — | 1 |
+| **[@harrison1311R](https://github.com/harrison1311R)** | — | — | 1 |
 | **[@slasgouzes](https://github.com/slasgouzes)** | — | — | 1 |
 | **[@cindyoberle-jpg](https://github.com/cindyoberle-jpg)** | — | — | 1 |
 | **[@Exsilium122](https://github.com/Exsilium122)** | — | — | 1 |
