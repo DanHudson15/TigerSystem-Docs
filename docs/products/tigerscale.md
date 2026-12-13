@@ -220,7 +220,7 @@ computer, and Tiger Studio does the rest — nothing to solder, wire or flash.
 
 ### Which scales work
 
-<img src="../assets/dymo-m5.jpg" width="420" alt="The DYMO M5 — a USB HID postal scale, power/tare/hold buttons and a small LCD" />
+<img src="../assets/dymo-m5.jpg" width="420" alt="The DYMO M10 — a USB HID postal scale, power/tare/hold buttons and a small LCD" />
 
 Tiger Studio reads standard **USB "HID Scale" devices** (HID usage page
 `0x8D`, usage `0x20`): starting with the **DYMO M5** and the rest of the DYMO M
